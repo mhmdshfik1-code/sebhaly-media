@@ -208,7 +208,7 @@
   }
  ],
  "fails": [],
- "sha256": "20df2f16aa5643a53ce7f0a35bbcb08127d66419ccb98890d439db83a85e0a73",
+ "sha256": "38d1a33870130b826763d86baf8dea3c208f19e5f61d9879bcf9254927b9109d",
  "first_sound_s": 0.05,
  "longest_gap_first_second_s": 0.05,
  "auto_pass": true,
